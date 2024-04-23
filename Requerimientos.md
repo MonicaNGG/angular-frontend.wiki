@@ -6,7 +6,4 @@
 | `RQ-04` | La aplicación permitirá a los usuarios dejar un comentario y la calificación (0-5 estrellas) una vez finalizado el tiempo de estadía en el inmueble. | Funcionario | Iván Sánchez |
 | `RQ-05` | La empresa necesita que la cancelación de reservas se maneje de la siguiente manera: Cuando se cancela la reserva antes de las 24 horas de la hora de llegada de los huéspedes, se devolverá el 100% del dinero. Cuando se cancela la reserva entre las 24 horas y las 12 horas antes de la hora de llegada de los huéspedes, se devolverá el 80% del dinero. Cuando se cancela la reserva entre las 12 horas y la hora de llegada de los huéspedes, se devolverá el 60% del dinero. | Funcionario | Iván Sánchez |
 | `RQ-06` | La aplicación permitirá la creación de usuarios con rol de funcionario, este estará encargado de la aplicación administrativamente pudiendo generar a un reporte de los inmuebles más pedidos por ciudad en el cual se presentarán los siguientes datos: ID inmueble, tipo de inmueble, ciudad, zona, servicios adicionales y precio promedio por noche), lo que puede ser útil para tomar decisiones comerciales y estratégicas. | Funcionario | Iván Sánchez |
-| `RQ-07` | X | X | X |
-| `RQ-08` | X | X | X |
-| `RQ-09` | X | X | X |
-| `RQ-10` | X | X | X |
+
