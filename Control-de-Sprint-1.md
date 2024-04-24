@@ -19,3 +19,6 @@ Este es el primer sprint (desde: 04/04/2024 a 18/04/2024) del proyecto MiKa Za. 
 | 4 | 11/04/2024 | [Ver evidencia](Daily-S-1-D-4) |
 | 5 | 14/04/2024 | [Ver evidencia](Daily-S-1-D-5) |
 | 6 | 16/04/2024 | [Ver evidencia](Daily-S-1-D-6) |
+| 7 | 18/04/2024 | [Ver evidencia](Daily-S-1-D-7) |
+| 8 | 20/04/2024 | [Ver evidencia](Daily-S-1-D-8) |
+| 9 | 23/04/2024 | [Ver evidencia](Daily-S-1-D-9) |
