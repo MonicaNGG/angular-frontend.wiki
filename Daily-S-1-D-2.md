@@ -1,6 +1,6 @@
 ## Sprint 1 - Daily 2  
 
-Abril 04/2024
+Abril 07/2024
 22:00
 
 ### Asistentes  
