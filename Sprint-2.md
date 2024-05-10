@@ -19,3 +19,4 @@ Este es el segundo sprint (desde: 30/04/2024 a 16/05/2024) del proyecto MiKa Za.
 | 2 | 02/05/2024 - 22:00 | [Ver evidencia](Daily-S-2-D-2) |
 | 3 | 04/05/2024 - 22:00 | [Ver evidencia](Daily-S-2-D-3) |
 | 4 | 07/05/2024 - 22:00 | [Ver evidencia](Daily-S-2-D-4) |
+| 5 | 09/05/2024 - 22:00 | [Ver evidencia](Daily-S-2-D-5) |
