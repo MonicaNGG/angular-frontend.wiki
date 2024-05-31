@@ -1,4 +1,4 @@
-## Sprint 2 - Daily 7
+## Sprint 2 - Daily 8
 
 Mayo 16/2024
 20:00
